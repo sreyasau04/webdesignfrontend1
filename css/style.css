@@ -1,0 +1,96 @@
+body{
+    margin: 0;
+    text-align: center;
+     font-family: "Merriweather", serif;
+     color: darkslategrey;
+
+}
+/* head section  */
+.head-section{
+    position: relative;
+    background-color: #CCFFFF;
+    padding-top: 30px;
+}
+h1{
+    margin: 50px auto 2rem;
+    font-family: "Sacramento", cursive;
+    color: rgb(56, 76, 39);
+    font-size: 3.654rem;
+}
+h2{
+    font-family: "Montserrat", sans-serif;
+    font-size: 32px;
+    color: black;
+    font-weight: 400;
+    padding-bottom: 10px;
+}
+.montain-image{
+    padding-bottom: 0;
+    margin-bottom: -4px;
+}
+.middle-cloud{
+    position: absolute;
+  bottom: 380px;
+  left: 304px;
+  width: 180px;
+}
+.top-cloud{
+    position: absolute;
+  top: 84px;
+  right: 316px;
+  width: 180px;
+}
+
+/* for content section */
+.content{
+    padding: 65px 0;
+}
+.profilepic{
+    border-radius: 100%;
+    height: 195px;
+    width: 230px;
+}
+p{
+    /* in line height we dont use unit. */
+    line-height: 2;
+    font-size: 18px;
+}
+.bio{
+    width: 50%;
+    margin: 0 auto;
+}
+hr{
+    border-style: none;
+    border-top-style: dotted;
+    border-color: black;
+    border-width: 5px;
+    width: 5%;
+    margin: 100px auto;
+}
+
+.intro{
+    width: 50%;
+    margin: auto;
+}
+
+.skill-row{
+    width: 50%;
+    margin: 100px auto;
+    text-align: left;
+}
+
+.skill-1{
+    border-radius: 10%;
+    height: 180px;
+    width: 180px;
+    float: right;
+    margin-left: 80px;
+}
+
+.skill-2{
+    border-radius: 10%;
+    height: 180px;
+    width: 180px;
+    float: left;
+    margin-left: auto;
+}
